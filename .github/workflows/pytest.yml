@@ -4,7 +4,7 @@ on: [push]
 jobs:
   test:
     name: Pytest (${{ matrix.python-version }}, ${{ matrix.os }})
-    runs-on: ${{ matrix.os }}
+    runs-on: puzl-ubuntu-latest
     strategy:
       fail-fast: false
       matrix:
